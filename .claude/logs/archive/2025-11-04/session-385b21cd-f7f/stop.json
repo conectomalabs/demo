@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2025-11-04T21:05:47.900163",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:05:49.455436",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:06:17.811948",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "Stop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:07:57.897340",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:08:37.314112",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "Stop",
+    "stop_hook_active": false
+  }
+]

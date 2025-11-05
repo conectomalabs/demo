@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2025-11-04T20:43:01.821086",
+    "session_id": "3cacccad-5a79-49e8-8d46-fbfc2a454f21",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/3cacccad-5a79-49e8-8d46-fbfc2a454f21.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  }
+]

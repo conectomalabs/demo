@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2025-11-04T21:12:11.635318",
+    "session_id": "8d85655f-bb4a-4898-b98e-3786974da65a",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/8d85655f-bb4a-4898-b98e-3786974da65a.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:12:15.218695",
+    "session_id": "8d85655f-bb4a-4898-b98e-3786974da65a",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/8d85655f-bb4a-4898-b98e-3786974da65a.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:12:59.119149",
+    "session_id": "8d85655f-bb4a-4898-b98e-3786974da65a",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/8d85655f-bb4a-4898-b98e-3786974da65a.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T21:13:07.041527",
+    "session_id": "8d85655f-bb4a-4898-b98e-3786974da65a",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/8d85655f-bb4a-4898-b98e-3786974da65a.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "Stop",
+    "stop_hook_active": false
+  }
+]

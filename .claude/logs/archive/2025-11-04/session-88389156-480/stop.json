@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-11-04T22:08:50.547599",
+    "session_id": "88389156-4806-49e4-9d94-23fa0c0e89e3",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/88389156-4806-49e4-9d94-23fa0c0e89e3.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  },
+  {
+    "timestamp": "2025-11-04T22:08:56.111179",
+    "session_id": "88389156-4806-49e4-9d94-23fa0c0e89e3",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/88389156-4806-49e4-9d94-23fa0c0e89e3.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "SubagentStop",
+    "stop_hook_active": false
+  }
+]

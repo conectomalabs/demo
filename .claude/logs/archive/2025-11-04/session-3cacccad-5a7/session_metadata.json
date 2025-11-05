@@ -1,0 +1,11 @@
+{
+  "session_id": "3cacccad-5a79-49e8-8d46-fbfc2a454f21",
+  "short_session_id": "3cacccad-5a7",
+  "date": "2025-11-04",
+  "finalized_at": "2025-11-04T20:43:01.821199",
+  "stop_data": {
+    "total_tokens": 0,
+    "total_cost": 0.0,
+    "stop_reason": "unknown"
+  }
+}

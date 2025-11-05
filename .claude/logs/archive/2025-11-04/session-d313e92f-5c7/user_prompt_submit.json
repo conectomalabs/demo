@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2025-11-04T23:37:54.696546",
+    "session_id": "d313e92f-5c71-4b7b-9ce1-b1259a0b6f6d",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/d313e92f-5c71-4b7b-9ce1-b1259a0b6f6d.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "create a github project with a kanban with the standard columns"
+  }
+]

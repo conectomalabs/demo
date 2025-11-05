@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-11-04T23:23:08.036283",
+    "session_id": "ce6342a6-0fa9-4e8d-bb82-8c450a627add",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/ce6342a6-0fa9-4e8d-bb82-8c450a627add.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "plan",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "this project is going to be a next.js app to monitor claude code agents"
+  },
+  {
+    "timestamp": "2025-11-04T23:41:31.418980",
+    "session_id": "ce6342a6-0fa9-4e8d-bb82-8c450a627add",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/ce6342a6-0fa9-4e8d-bb82-8c450a627add.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "acceptEdits",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "is it fetching real data?"
+  }
+]

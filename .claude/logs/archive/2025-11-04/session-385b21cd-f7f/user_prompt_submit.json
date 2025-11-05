@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2025-11-04T21:06:02.388257",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "@db-optimizer"
+  },
+  {
+    "timestamp": "2025-11-04T21:07:17.235705",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "init"
+  },
+  {
+    "timestamp": "2025-11-04T21:07:25.192261",
+    "session_id": "385b21cd-f7f6-4577-a18a-9417b6534880",
+    "transcript_path": "/Users/ignaciopastor/.claude/projects/-Users-ignaciopastor-Projects-sng-demo/385b21cd-f7f6-4577-a18a-9417b6534880.jsonl",
+    "cwd": "/Users/ignaciopastor/Projects/sng/demo",
+    "permission_mode": "default",
+    "hook_event_name": "UserPromptSubmit",
+    "prompt": "/init "
+  }
+]
